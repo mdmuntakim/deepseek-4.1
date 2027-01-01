@@ -1,8 +1,14 @@
 {
-  "step": 0,
-  "loss": null,
-  "val_loss": null,
+  "step": 249,
+  "loss": 0.2401,
+  "val_loss": 0.4232,
   "loop_count": 0,
-  "timestamp": "2027-01-01T00:00:00+00:00",
-  "note": "Initialized repository; waiting for first GitHub Actions training loop."
+  "tokens_this_loop": 318720,
+  "avg_tok_per_s": 5419.4,
+  "elapsed_s": 58.8,
+  "tbin_size_mb": 4.356,
+  "tbin_crc32c": "223033fb",
+  "params": 8072960,
+  "stopped_by_signal": true,
+  "timestamp": "2027-01-01T05:39:03.718642+00:00"
 }

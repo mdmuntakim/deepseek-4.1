@@ -1,14 +1,14 @@
 {
-  "step": 153905,
-  "loss": 0.0102,
-  "val_loss": 0.0102,
+  "step": 228134,
+  "loss": 0.0101,
+  "val_loss": 0.0126,
   "loop_count": 0,
-  "tokens_this_loop": 77408000,
-  "avg_tok_per_s": 3686.4,
-  "elapsed_s": 20998.5,
+  "tokens_this_loop": 95013120,
+  "avg_tok_per_s": 4524.7,
+  "elapsed_s": 20998.8,
   "tbin_size_mb": 4.356,
-  "tbin_crc32c": "3090459e",
+  "tbin_crc32c": "75555454",
   "params": 8072960,
   "stopped_by_signal": true,
-  "timestamp": "2027-01-02T03:41:43.117280+00:00"
+  "timestamp": "2027-01-02T13:05:59.939739+00:00"
 }
